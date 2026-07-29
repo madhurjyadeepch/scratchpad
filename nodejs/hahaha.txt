@@ -1,0 +1,6 @@
+This is a file to let you know how many lines are there.
+I think there are more lines than you think there are.
+There maybe some file which we don't have access to.
+But I think the answer for this question should be five lines.
+Because I am going to write one more.
+Oh now, it's six.
