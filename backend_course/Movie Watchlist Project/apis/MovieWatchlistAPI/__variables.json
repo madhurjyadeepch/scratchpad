@@ -1,0 +1,14 @@
+{
+  "$schema": "https://assets.requestly.com/local/v1.14.0/collection-variables.json",
+  "BaseURL": {
+    "id": "dec1928e-7336-4f8e-8579-b123fa7ed402",
+    "syncValue": "http://localhost:5001",
+    "type": "string",
+    "isEnabled": true,
+    "rank": "hmsaal966",
+    "createdAt": "2026-08-01T11:32:46.109Z",
+    "updatedAt": "2026-08-01T11:32:46.109Z",
+    "createdBy": null,
+    "updatedBy": null
+  }
+}
